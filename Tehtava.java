@@ -1,6 +1,7 @@
 class Tehtava {
     public static void main(String[] args)
     {
-        System.out.println("Lauri was here");
+        tulostettavatViestit tulostettavat = new tulostettavatViestit();
+        System.out.println(tulostettavat.viestit[(int) (Math.random() * tulostettavat.viestit.length)]);
     }
 }
