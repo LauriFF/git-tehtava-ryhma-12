@@ -4,5 +4,6 @@ public class tulostettavatViestit {
         "Hyvää joulua",
         "Moro",
         "java on perC",
+        "viides viesti",
     };
 }
